@@ -121,6 +121,10 @@ Teaching taste : The Cochin Restaurants, Musical Boats and Bullock Carts
 
 Cochin Restaurant - sell cheap meal using only non - rice grains - teaching restaurant - women were not going to these restaurant 
 
+Feeding  the Working Body - Canteens , estates and the calorie
+
+WR Acroid - researcher on diet and consumption
+
 
 
 #### Tanja Buhrer - 02.12.26
