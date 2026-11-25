@@ -113,7 +113,13 @@ Everyday reactions to Wheat -
 2. Bad grain wheat - moth eaten
 3. Wheat was hard to process, as there was no mill in many parts of Kerala, like Cochin. Besides, transport of grain across border , like in Mattancherry. Rice mills cannot operate wheat. Very few household mills. 
 4. Cost of milling wheat was really high fourfold along with the cost of ghee , sugar and an iron griddle to eat the chapati with . Boiling wheat like rice , for longer took fuel. 
-5. Diarrhea from uncooked wheat - people is a malnourished state, not being e
+5. Diarrhoea from uncooked wheat - people is a malnourished state, not being able to digest the food and dehydration from diarrhoea weakened them further
+
+Teaching taste : The Cochin Restaurants, Musical Boats and Bullock Carts
+
+“Among rice - eaters should be encourage even after the food crisis is over” - wanted to nationalise the Indian taste
+
+Cochin Restaurant - sell cheap meal using only non - rice grains - teaching restaurant - women were not going to these restaurant 
 
 
 
