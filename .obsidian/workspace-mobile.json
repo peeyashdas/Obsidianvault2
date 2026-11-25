@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sensory History by Mark M Smith.md",
+                "file": "Thesis/Colloquium.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sensory History by Mark M Smith"
+              "title": "Colloquium"
             }
           }
         ],
@@ -211,8 +211,8 @@
   },
   "active": "d812c9b52c5feb7f",
   "lastOpenFiles": [
-    "Thesis/Sensory History of Smell.md",
     "Sensory History by Mark M Smith.md",
+    "Thesis/Sensory History of Smell.md",
     "Thesis/The Technology of Sanitation in Colonial Delhi.md",
     "Thesis/Delhi’s Belly - Micheal Mann.md",
     "Thesis/Smell.md",

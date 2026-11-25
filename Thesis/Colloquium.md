@@ -98,7 +98,14 @@ how does popularity linked to the nationalist discourse?
 
 Effect of Chaudhuri comes from the English, exclusively doing programmes in English. People write to the editor and they say that this week there has been many, that they would like to hear more music. 
 
+#### Mallory Cerkleski - 25.11.26
 
+Substitution propaganda, teaching taste , did it work?
+
+1942 - Burma falls and India owes about 15% of its rice supply. Kerala loses 50-60% of its rice supply.
+Rice - dependent Travancore, Cochin , Malabar are left exposed : 90,000 die in Travancore alone
+
+Main difficu
 
 
 #### Tanja Buhrer - 02.12.26
