@@ -105,7 +105,16 @@ Substitution propaganda, teaching taste , did it work?
 1942 - Burma falls and India owes about 15% of its rice supply. Kerala loses 50-60% of its rice supply.
 Rice - dependent Travancore, Cochin , Malabar are left exposed : 90,000 die in Travancore alone
 
-Main difficu
+Main difficulties encountered - insufficient rice supply, aversion of people to consume anything other than rice - this food preference was strong and real but also brought out by extreme amount of inefficiencies in the administration (What was the fault in the distribution system? Answered in the 1st chapter of the book)
+
+Everyday reactions to Wheat - 
+
+1. Access to rice was based on class and caste - black marketing and hoarding - rice in the black market was sold to buy extra wheat and tapioca
+2. Bad grain wheat - moth eaten
+3. Wheat was hard to process, as there was no mill in many parts of Kerala, like Cochin. Besides, transport of grain across border , like in Mattancherry. Rice mills cannot operate wheat. Very few household mills. 
+4. Cost of milling wheat was really high fourfold along with the cost of ghee , sugar and an iron griddle to eat the chapati with . Boiling wheat like rice , for longer took fuel. 
+5. Diarrhea from uncooked wheat - people is a malnourished state, not being e
+
 
 
 #### Tanja Buhrer - 02.12.26
