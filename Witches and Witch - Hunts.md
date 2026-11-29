@@ -18,6 +18,7 @@ Wolfgang Behringer
 	- Major persecutions - 100 - 249
 	- Massive witch hunt - 250+ in less than 5 years
 
-- Legislation on maleficum in European law (51-52)
+- Legislations on maleficum in European law (See pp 51-52)
 - “The decisive step towards mass persecution of witches was the construction of a cumulative concept of witchcraft during the late fourteenth and early fifteenth centuries when the first scale witch hunts and major persecutions were launches in some alpine valleys.”(57) “Only around 1400 that different aspects of witchcraft  and heresy were assembled to the specific European concept of witchcraft, which allowed witch hunts of unprecedented severity”(59)
+- Behringer traces the origin of the cumulative crime of witchcraft in Europe, to the Dutch’s of Savoy. He points that the thirteenth century already saw the climatic deterioration around the alps , connecting it with the increased number of witch trials in Italy, France and Switzerland. The persecution of chancellor of Savoy, Dr. Jean Lageret on the accusations of Duke Amadeus who felt “bewitched” snowballed into persecution of Jews, Waldesians and witches. Important texts like Statuta Sabaudiae and Pope Eugenius IV ‘s decree that linked Savoy with female and male witches or Waldensians gained traction. The cumulative crime of witchcraft thus encompassed heresy, anti - Judaism and sorcery. (61)
 - 
