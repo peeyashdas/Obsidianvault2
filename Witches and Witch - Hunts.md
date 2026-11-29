@@ -4,5 +4,16 @@ Wolfgang Behringer
 - Witch beliefs are neither uniform nor distributed evenly. (14)
 - Behringer rightly argues that the mere belief in witchcraft does not “open the gates” for persecution and prosecution. Thus , it in important to evaluate the factors that contributed to the persecution of witches. (47)
 - There are texts and law codes preceding The Hammer of the Witches that had codified laws against witchcraft including prescribed punishments as sever as death. However, Behringer observes that it is hard to conclude if these laws were enacted. Most of the knowledge about the ancient societies have come from the travellers account or enthnographers report. (48)
-- “How decisively a change in definition of witchcraft can alter the interpretation of witchcraft is shown by the case of Ancient Rome. Harmful magic was a punishable crime in Ancient Rome, and a case exemplifying the statute against the magical theft in of crops in the earliest Roman law code , the XII tables, proves that the notion of limited good was prevalent among the Italian peasantry. The persecution of sorcerers assumed unprecedented dimension sin the late Roman republic. In the context of an epidemic illness with high mortality , 170 women were executed as witched in 331 BC. It seems to have been an exceptional case thought, since Livy emphasises there has been no similar persecution in Rome before.” (48)
-- 
+- “How decisively a change in definition of witchcraft can alter the interpretation of witchcraft is shown by the case of Ancient Rome. 
+	- Harmful magic was a punishable crime in Ancient Rome, and a case exemplifying the statute against the magical theft in of crops in the earliest Roman law code , the XII tables, proves that the notion of limited good was prevalent among the Italian peasantry. The persecution of sorcerers assumed unprecedented dimension sin the late Roman republic. In the context of an epidemic illness with high mortality , 170 women were executed as witched in 331 BC. It seems to have been an exceptional case thought, since Livy emphasises there has been no similar persecution in Rome before.” (48)
+
+- Types of Witch Hunts (49)
+	- Large scale witch hunts = more than 20 executions in one year - worked on by Midelffort
+	- Small panics = groups of four, five , six , ten people arrested, tortured and killed over eight to fourteen months - worked on by Bill Monter
+	- National witch hunt  = based on number of trials and not execution 
+- Types of Witch Hunts according to Behringer
+	- Witch trials - 0-3 execution
+	- Panic trials - 4-19
+	- Large scale witch-hunts - 20 - 29
+	- Major persecutions - 100 - 249
+	- Massive witch hunt - 250+ in less than 5 years 
