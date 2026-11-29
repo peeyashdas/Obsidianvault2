@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "9d1cd80c2b057aa3",
+        "id": "7c15e375fec634e7",
         "type": "tabs",
         "children": [
           {
-            "id": "2a8adc94ee2d9a8c",
+            "id": "7e9454644205ad9b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Thesis/Colloquium.md",
+                "file": "Witches and Witch - Hunts.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Colloquium"
-            }
-          },
-          {
-            "id": "b4e2b9a534d3511f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Thesis/Delhi’s Belly - Micheal Mann.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Delhi’s Belly - Micheal Mann"
-            }
-          },
-          {
-            "id": "d812c9b52c5feb7f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Thesis/Colloquium.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Colloquium"
+              "title": "Witches and Witch - Hunts"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -209,12 +180,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d812c9b52c5feb7f",
+  "active": "7e9454644205ad9b",
   "lastOpenFiles": [
+    "Witches and Witch - Hunts.md",
+    "Thesis/Colloquium.md",
+    "Thesis/Delhi’s Belly - Micheal Mann.md",
+    "/Courses",
     "Sensory History by Mark M Smith.md",
     "Thesis/Sensory History of Smell.md",
     "Thesis/The Technology of Sanitation in Colonial Delhi.md",
-    "Thesis/Delhi’s Belly - Micheal Mann.md",
     "Thesis/Smell.md",
     "/Thesis",
     "Courses/Thoughts On Archives.md",
@@ -224,7 +198,6 @@
     "Thesis/Planning of New Delhi.md",
     "Courses/Mapping the Schools of History.md",
     "Thesis/Sheldon Watts , British Development Policies and Malaria in India 1897 - c.1929..md",
-    "Thesis/Colloquium.md",
     "Pasted image 20261111164201.png",
     "Courses/Listening, Reception, ‘structures of feeling’ of a new medium.md",
     "Courses/Journal Entries.md",
@@ -243,14 +216,12 @@
     "Pasted image 20261111164849.png",
     "Pasted image 20261111164330.png",
     "Thesis/David Arnold.md",
-    "Lectures and Talks/Mother, Lover, Shakti - Hans Harder.md",
     "Untitled.base",
     "Untitled.canvas",
     "Sonic Regimes 2026.pdf",
     "History of History",
     "Courses",
     "Lectures and Talks",
-    "Thesis",
     "IMG_0228.jpeg",
     "IMG_0228.png"
   ]

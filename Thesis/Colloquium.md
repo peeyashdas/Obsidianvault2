@@ -98,7 +98,7 @@ how does popularity linked to the nationalist discourse?
 
 Effect of Chaudhuri comes from the English, exclusively doing programmes in English. People write to the editor and they say that this week there has been many, that they would like to hear more music. 
 
-#### Mallory Cerkleski - 25.11.26
+#### Mallory Cerkleski - 25.11.26 - DONE
 
 Substitution propaganda, teaching taste , did it work?
 
