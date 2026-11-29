@@ -1,9 +1,13 @@
 Wolfgang Behringer
 
 - Malinowski Claimed that magical belief and practices serve similar functions in all civilisations and witchcraft beliefs from the Arctic to Australia have necessarily emerged with similar patterns (13)
+
 - Witch beliefs are neither uniform nor distributed evenly. (14)
+
 - Behringer rightly argues that the mere belief in witchcraft does not “open the gates” for persecution and prosecution. Thus , it in important to evaluate the factors that contributed to the persecution of witches. (47)
+
 - There are texts and law codes preceding The Hammer of the Witches that had codified laws against witchcraft including prescribed punishments as sever as death. However, Behringer observes that it is hard to conclude if these laws were enacted. Most of the knowledge about the ancient societies have come from the travellers account or enthnographers report. (48)
+
 - “How decisively a change in definition of witchcraft can alter the interpretation of witchcraft is shown by the case of Ancient Rome. 
 	- Harmful magic was a punishable crime in Ancient Rome, and a case exemplifying the statute against the magical theft in of crops in the earliest Roman law code , the XII tables, proves that the notion of limited good was prevalent among the Italian peasantry. The persecution of sorcerers assumed unprecedented dimension sin the late Roman republic. In the context of an epidemic illness with high mortality , 170 women were executed as witched in 331 BC. It seems to have been an exceptional case thought, since Livy emphasises there has been no similar persecution in Rome before.” (48)
 
@@ -19,6 +23,10 @@ Wolfgang Behringer
 	- Massive witch hunt - 250+ in less than 5 years
 
 - Legislations on maleficum in European law (See pp 51-52)
-- “The decisive step towards mass persecution of witches was the construction of a cumulative concept of witchcraft during the late fourteenth and early fifteenth centuries when the first scale witch hunts and major persecutions were launches in some alpine valleys.”(57) “Only around 1400 that different aspects of witchcraft  and heresy were assembled to the specific European concept of witchcraft, which allowed witch hunts of unprecedented severity”(59)
+
+-  “The decisive step towards mass persecution of witches was the construction of a cumulative concept of witchcraft during the late fourteenth and early fifteenth centuries when the first scale witch hunts and major persecutions were launches in some alpine valleys.”(57) “Only around 1400 that different aspects of witchcraft  and heresy were assembled to the specific European concept of witchcraft, which allowed witch hunts of unprecedented severity”(59)
+
 - Behringer traces the origin of the cumulative crime of witchcraft in Europe, to the Dutch’s of Savoy. He points that the thirteenth century already saw the climatic deterioration around the alps , connecting it with the increased number of witch trials in Italy, France and Switzerland. The persecution of chancellor of Savoy, Dr. Jean Lageret on the accusations of Duke Amadeus who felt “bewitched” snowballed into persecution of Jews, Waldesians and witches. Important texts like Statuta Sabaudiae and Pope Eugenius IV ‘s decree that linked Savoy with female and male witches or Waldensians gained traction. The cumulative crime of witchcraft thus encompassed heresy, anti - Judaism and sorcery. (61)
-- 
+
+- “Despite detailed research we do not yet know exactly how the massive witch hunts of 1420s came about. Andrea Blaubert suggested that against the backdrop of all kinds of misfortune the decisive spark may have come from inflammatory preaching campaigns that spread the notion of conspiracy of heretical witches , offering the populace an opportunity for intervention” (67)
+- In a depiction of devil worship and nocturnal flight of Waldensians witches by Johannes Tinctoris, one can see 
