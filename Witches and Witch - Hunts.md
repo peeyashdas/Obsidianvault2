@@ -16,4 +16,7 @@ Wolfgang Behringer
 	- Panic trials - 4-19
 	- Large scale witch-hunts - 20 - 29
 	- Major persecutions - 100 - 249
-	- Massive witch hunt - 250+ in less than 5 years 
+	- Massive witch hunt - 250+ in less than 5 years
+
+- Legislation on maleficum in European law (51-52)
+- “
