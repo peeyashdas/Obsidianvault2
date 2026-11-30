@@ -50,10 +50,12 @@ Statistics on witch execution in European countries (148 - 10)
 
 **Behringer’s evaluation of the women as major victims of witch - hunts** (157 - 158)
 
-Factors that contributed to witch hunts according to Behringer - 
-1. Topography
-2. Structure of settlement
-3. Type of agriculture 
-4. Price curves of grain
-5. High mortality rates
-6. Psychology of witch - hunters 
+- Factors that contributed to witch hunts according to Behringer - 
+	1. Topography
+	2. Structure of settlement
+	3. Type of agriculture 
+	4. Price curves of grain
+	5. High mortality rates
+	6. Psychology of witch - hunters 
+
+- “Cultural production was stimulated by the fantasies of witchcraft atleast from about 1500. Many of these works especially in art reflected the male gaze that was prevalent in the fantastical imagination of witchcraft , including works of Hans Baldung Grien who distastefully depicted the  carnal lust between the witch and devil. It seems , write Behringer, that artists who denied any metaphysical presence in the worldly affairs a
