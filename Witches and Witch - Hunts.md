@@ -37,4 +37,8 @@ The European Age of Witch - Hunting
 - After 1560 the large scale witch trial became the new style of witch - hunting. (83) Behringer asks as to why there was this sudden change of mind that led to such large number of pogroms? (84) According to Behringer, what people were really affected by was the damage to their health and property that accounted for an “unnatural” degree of hardship and therefore merit witches as scapegoats. (87) Consequently , he links the witch hunts with the Little Ice Age, as it is that the witchcraft was traditionally associated with weather - making.  (87 - 88)
 - “Learned demonology , religious denomination and Roman law did not play much of a role in the first major witch - hunts. Instead , the lord consulted neighbouring lords and eventually hired an experienced witch - finder. As in so many sixteenth - century trials , the witch finder was not just a cunning man, but an executioner , experienced in the trying and torturing of witches.“ (86) 
 - The persecution of Anna Stirnerin and Anna Rentzin (85 - 87)
-- 
+
+The End of Massive Witch Hunts - Causes 
+
+- Rabb argues that the general mood of European socio - political landscape had altered by the second third of the 17th century, replaced by a general truffle for more stability in a world previously plagued by persecution, wars and revolutions(134)
+- Furthermore, the European economy seemed to stabilise to a certain degree due to the enormous loss of population , and partly due to the improvement in agriculture in Western Europe. Diseases like leprosy and bubonic plague also receded from the European landscape though the reasons are unclear according to Behringe. 
