@@ -46,4 +46,6 @@ The End of Massive Witch Hunts - Causes
 - Behringer writes that all across Europe the witch hunts and the execution of witches petered out in that e1680s. (135)
 
 Statistics on witch execution in European countries (148 - 10)
-- There were atleast 50,000 legal executions for witchcraft in Europe. (149)
+- There were at least 50,000 legal executions for witchcraft in Europe. (149)
+
+**Behringer’s evaluation of the women as major victims of witch - hunts** (157 - 158)
