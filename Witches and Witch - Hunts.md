@@ -58,4 +58,9 @@ Statistics on witch execution in European countries (148 - 10)
 	5. High mortality rates
 	6. Psychology of witch - hunters 
 
-- “Cultural production was stimulated by the fantasies of witchcraft atleast from about 1500. Many of these works especially in art reflected the male gaze that was prevalent in the fantastical imagination of witchcraft , including works of Hans Baldung Grien who distastefully depicted the  carnal lust between the witch and devil. It seems , write Behringer, that artists who denied any metaphysical presence in the worldly affairs a
+
+Creation of a Tradition : Old and ‘New Witches’ 
+
+- “Cultural production was stimulated by the fantasies of witchcraft atleast from about 1500.“ (230) Many of these works especially in art reflected the male gaze that was prevalent in the fantastical imagination of witchcraft , including works of Hans Baldung Grien who distastefully depicted the  carnal lust between the witch and devil. It seems , write Behringer, that artists who denied any metaphysical presence in the worldly affairs and yet toyed with the aspects of contemporary demonology and witchcraft, did merely to use the subject of portray nude women and sexual fantasies. (231) Though “a definitive break with the past and a creative reinterpretation occurred in the period of Romanticism”.
+
+- “Every man had a mother , and many had sisters , wives and daughters, and in traditional societies , as well as in early modern Europe , to accuse a woman meant attacking the honour of the family, for most the head of the household, usually the father. Witch - hunting therefore was not woman - hunting, despite the fact that a majority of those convicted were women in many, but not all , societies.” (243)
