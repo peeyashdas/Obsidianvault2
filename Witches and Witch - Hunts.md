@@ -49,3 +49,11 @@ Statistics on witch execution in European countries (148 - 10)
 - There were at least 50,000 legal executions for witchcraft in Europe. (149)
 
 **Behringer’s evaluation of the women as major victims of witch - hunts** (157 - 158)
+
+Factors that contributed to witch hunts according to Behringer - 
+1. Topography
+2. Structure of settlement
+3. Type of agriculture 
+4. Price curves of grain
+5. High mortality rates
+6. Psychology of witch - hunters 
