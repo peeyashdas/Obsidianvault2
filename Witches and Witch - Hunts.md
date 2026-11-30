@@ -32,5 +32,9 @@ Wolfgang Behringer
 
 - In a depiction of devil worship and nocturnal flight of Waldensians witches by Johannes Tinctoris, one can see both men and women figuring as witches, in 1460. (70)
 
-- After 1560 the large scale witch trial became the new style of witch - hunting. (83) Behringer asks as to why there was this sudden change of mind that led to such large number of pogroms? (84) 
-- “Learned demonology , religious denomination and Roman law did not play much of a role in the first major witch - hunts. Instead , the lord consulted neighbouring lords and eventually hired an experienced witch - finder. As in so many sixteenth - century trials , the witch finder was not just a cunning man, but an executioner , exp
+The European Age of Witch - Hunting
+
+- After 1560 the large scale witch trial became the new style of witch - hunting. (83) Behringer asks as to why there was this sudden change of mind that led to such large number of pogroms? (84) According to Behringer, what people were really affected by was the damage to their health and property that accounted for an “unnatural” degree of hardship and therefore merit witches as scapegoats. (87) Consequently , he links the witch hunts with the Little Ice Age, as it is that the witchcraft was traditionally associated with weather - making.  (87 - 88)
+- “Learned demonology , religious denomination and Roman law did not play much of a role in the first major witch - hunts. Instead , the lord consulted neighbouring lords and eventually hired an experienced witch - finder. As in so many sixteenth - century trials , the witch finder was not just a cunning man, but an executioner , experienced in the trying and torturing of witches.“ (86) 
+- The persecution of Anna Stirnerin and Anna Rentzin (85 - 87)
+- 
