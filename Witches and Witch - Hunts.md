@@ -40,5 +40,10 @@ The European Age of Witch - Hunting
 
 The End of Massive Witch Hunts - Causes 
 
-- Rabb argues that the general mood of European socio - political landscape had altered by the second third of the 17th century, replaced by a general truffle for more stability in a world previously plagued by persecution, wars and revolutions(134)
-- Furthermore, the European economy seemed to stabilise to a certain degree due to the enormous loss of population , and partly due to the improvement in agriculture in Western Europe. Diseases like leprosy and bubonic plague also receded from the European landscape though the reasons are unclear according to Behringe. 
+- Rabb argues that the general mood of European socio - political landscape had altered by the second third of the 17th century, replaced by a general truffle for more stability in a world previously plagued by persecution, wars and revolutions (134)
+- Furthermore, the European economy seemed to stabilise to a certain degree due to the enormous loss of population , and partly due to the improvement in agriculture in Western Europe. Diseases like leprosy and bubonic plague also receded from the European landscape though the reasons are unclear according to Behringer. (134)
+- As the uncertainties of life became fewer , the witch hunts faded out in Western Europe , or forcibly outlawed by the absolutist powers (135)
+- Behringer writes that all across Europe the witch hunts and the execution of witches petered out in that e1680s. (135)
+
+Statistics on witch execution in European countries (148 - 10)
+- There were atleast 50,000 legal executions for witchcraft in Europe. (149)
