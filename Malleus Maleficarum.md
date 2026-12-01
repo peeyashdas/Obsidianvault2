@@ -2,6 +2,6 @@ Honestly, I don’t know why the scholars who have extensively worked on the iss
 
 Behringer argues that if the history of witch hunt was recorded in the northern parts of Europe,, then according to the local beliefs men instead of women would have constituted more victims than now. At the same time, he claims that the greater proportion of female victims in witch hunts was true not only of Europe but of the non - European societies, which somehow should absolve Europe of any responsibility. Moreover, what is important is to realise the in these two statements Behringer contradicts the idea that the witch hunts were localised phenomenon which only by chance happened to be disproportionate in its attack on women, as he displays that across the time and geography, women have been predominant victims of witch-hunts. 
 
-Important sections of the Book - 
 
-I.B Sorceress
+Malleus uses the form of disputed questions that appears in the work of Acquinas
+
