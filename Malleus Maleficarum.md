@@ -5,4 +5,8 @@ Behringer argues that if the history of witch hunt was recorded in the northern 
 
 Malleus uses the form of disputed questions that appears in the work of Acquinas
 
-Satanism / diabolism 
+Notes on sorcerer, sorceress and sorcery
+
+Translated from Latino maleficus, malefica, maleficium - to describe malevolent magic and its practisioners 
+According to Mackey, there is no equivalent term for witch in the English corpus, however, - uses the term wizard to distinguish between male and female sorceress. However, Mackey argues that the terms wizard and warlock connote the practioners of learned magic , who are most certainly not the people intended when the term maleficus is used. 
+According to Mackey , witchcraft seems to be female oriented therefore the term malevolent magic has been used. 
