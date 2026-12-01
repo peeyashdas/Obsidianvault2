@@ -5,3 +5,4 @@ Behringer argues that if the history of witch hunt was recorded in the northern 
 
 Malleus uses the form of disputed questions that appears in the work of Acquinas
 
+Satanism / diabolism 
