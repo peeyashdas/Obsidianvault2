@@ -1,12 +1,12 @@
 Wolfgang Behringer
 
-- Malinowski Claimed that magical belief and practices serve similar functions in all civilisations and witchcraft beliefs from the Arctic to Australia have necessarily emerged with similar patterns (13)
+- Malinowski claimed that magical belief and practices serve similar functions in all civilisations and witchcraft beliefs from the Arctic to Australia have necessarily emerged with similar patterns (13)
 
 - Witch beliefs are neither uniform nor distributed evenly. (14)
 
 - Behringer rightly argues that the mere belief in witchcraft does not “open the gates” for persecution and prosecution. Thus , it in important to evaluate the factors that contributed to the persecution of witches. (47)
 
-- There are texts and law codes preceding The Hammer of the Witches that had codified laws against witchcraft including prescribed punishments as sever as death. However, Behringer observes that it is hard to conclude if these laws were enacted. Most of the knowledge about the ancient societies have come from the travellers account or enthnographers report. (48)
+- There are texts and law codes preceding The Hammer of the Witches that had codified laws against witchcraft including prescribed punishments as sever as death. However, Behringer observes that it is hard to conclude if these laws were enacted. Most of the knowledge about the ancient societies have come from the travellers account or ethnographers report. (48)
 
 - “How decisively a change in definition of witchcraft can alter the interpretation of witchcraft is shown by the case of Ancient Rome. 
 	- Harmful magic was a punishable crime in Ancient Rome, and a case exemplifying the statute against the magical theft in of crops in the earliest Roman law code , the XII tables, proves that the notion of limited good was prevalent among the Italian peasantry. The persecution of sorcerers assumed unprecedented dimension sin the late Roman republic. In the context of an epidemic illness with high mortality , 170 women were executed as witched in 331 BC. It seems to have been an exceptional case thought, since Livy emphasises there has been no similar persecution in Rome before.” (48)
