@@ -26,3 +26,9 @@ PART 2
 Q1.C6 - 320
 Q1.C7 - 323
 Q1.C13 - 366
+
+Introduction 
+
+Representation shapes material existence
+
+Wolfgang Behringer in his extensive work on the global history of Witchcraft and witch hunts , invokes the invention of tradition by Hobsbawm and Ranger , to historicise the global presence of belief in witch-hunt. 
