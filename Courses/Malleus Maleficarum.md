@@ -31,6 +31,3 @@ Introduction
 
 Representation shapes material existence
 
-Wolfgang Behringer in his extensive work on the global history of Witchcraft and witch hunts , invokes the invention of tradition by Hobsbawm and Ranger , to historicise the global presenc
-
-According to the Merriam-Webster definition, a witch is  “a person (especially a woman) who is credited with having usually malignant supernatural powers”, and yet writing on witchcraft and witch hunt in the global history, historian Wolfgang Behringer argues that even if more number of women were persecuted in the witch hunts across the world historically, witch-hunt was not woman hunt.
