@@ -8,27 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7e9454644205ad9b",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
             "id": "c6b5dc684cb05b39",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Courses/Witches and Witch - Hunts.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Witches and Witch - Hunts"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -189,6 +182,7 @@
   },
   "active": "c6b5dc684cb05b39",
   "lastOpenFiles": [
+    "Courses/Malleus Maleficarum.md",
     "Untitled.base",
     "Malleus Maleficarum.md",
     "Pasted image 20261111164849.png.md",
