@@ -101,7 +101,7 @@ Summarise essay
 - You are a historical consultant helping develop an update to your case study game to expand its engagement with current scholarship . Write a proposal for an additional quest and its associated mechanics , and argue for why it should be included. 
 
 Quest - add a function , or a narrative component (diplomatic encounter in CK2) , can involve adding component 
-Associated mechanics 
+Associated mechanics - 
 
 Expand engagement with current scholarship
 
