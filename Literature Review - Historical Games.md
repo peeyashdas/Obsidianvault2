@@ -84,4 +84,4 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 
 1. Fourth wave feminism 
 	- Women’s use of social median as a means of activism, eg. girl gaze project, free the nipple campaign
-	- 
+2. 
