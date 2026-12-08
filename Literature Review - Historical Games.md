@@ -51,3 +51,6 @@ Historical Video Games as Complex Public History
 - Methodology: ignoring the budget and hiring a game design team , the article imagines how historical research could be presented as a scholarly game
 - The article analyses Assassin’s Creed series, Total War series, L.A Noire, Red Dead Redemption, Crusader Kings II, Europa Universalis, Walden 
 
+“History is so important to contemporary game design that in The Art of Game, Jesse Schell recommends aspiring game designers to study history” (208)
+
+“ Video games represent ‘the behaviour of systems’ (Fullerton and Swain 2008a, 57, 2008b, 2008c) and ‘make arguments about how social or cultural systems work in the world – or how they could work’ (Bogost 2008, 136).“ (208)
