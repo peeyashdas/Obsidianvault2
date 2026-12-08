@@ -62,5 +62,9 @@ Historical Video Games as Complex Public History
 Spring has noted that the popular history games that he discusses in the article all offer examples into creating scholarly video game. Each offer an aspect of potential genres, means of constructing historical narratives and ideas for developing fully historically based mechanics. Can I borrow any of these mechanics to add to my proposal?
 
 
-Spring writes that a stark difference between the monograph publication of a historian and the scholarly video game, lies in the targeted audience. Often, writing for other historians, writes Spring, the historical works tend to sideline the engaging or entertainment aspect of the text. However, the playability of a video game deeply relies on the its ability to engage the player, and thus, it is important that in its complexity it must not sacrifice the playability of a game.
+Spring writes that a stark difference between the monograph publication of a historian and the scholarly video game, lies in the targeted audience. Often, writing for other historians, writes Spring, the historical works tend to sideline the engaging or entertainment aspect of the text. However, the playability of a video game deeply relies on the its ability to engage the player, and thus, it is important that in its complexity it must not sacrifice the playability of a game. In designing the scholarly game, writes Spring , “the historian must assess the relevant primary source material a determine how engaging with it could be most enjoyable”. (216)
 
+One way in which this has been achieved by two games are Pentiment and Tiny Bookshop. While Pentiment, a historical video game engages the temporal authenticity of the characters in the artistic style that has been employed to create them, thus incorporating a cultural knowledge as a visual effect, Tiny Bookshop, far from the genre of historical games, incorporates knowledge of books, by shelving the bookshelf with real titles, giving the players an opportunity to engage in books that exist in real life. A similar attempt make be undertaken by historical video games that deal with manuscript, and historical sources. 
+
+
+#### 
