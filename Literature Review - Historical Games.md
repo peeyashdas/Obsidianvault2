@@ -69,7 +69,7 @@ One way in which this has been achieved by two games are Pentiment and Tiny Book
 #### What Do Players Learn from Videogames? John Majewski
 
 1. Majewski points that Sid Meiers’ Civilisation allows the player great historical agency to shape their entire civilisation as well as world history. Historical agency is a desirable element to provide to the player, however, in order to maintain the historical authenticity it is important to probe into the question of agency itself. To ask who have been the historical agents and how? Surely the answer will no be the same if we were to look at it through lens of race, gender, class, nationalities , and intersectionalities there of. For my quest proposal of Guild II, I therefore wish to argue for a differential degree of historical agency based on that biological sex of the playing agent.
-#### Women in Historical and Archaeological Video Games - Jane Drycott
+#### Women in Historical and Archaeological Video Games - ed. Jane Drycott
 
 Introduction
 
@@ -80,3 +80,8 @@ Expectations vs. Reality : Perceived accuracy when women are in historical video
 
 1. Manning argues that historical accuracy is used by gamers under the belief that untold recently women were confined to domestic spaces and therefore should not figure as action heroes in the video games. (57)
 
+Fourth wave feminism in video games: An Analysis of Lara Croft 
+
+1. Fourth wave feminism 
+	- Women’s use of social median as a means of activism, eg. girl gaze project, free the nipple campaign
+	- 
