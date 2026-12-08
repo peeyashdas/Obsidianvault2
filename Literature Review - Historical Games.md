@@ -2,6 +2,7 @@
 
 Key words : agent - based emergence, counter factual, system model long medium, 
 
+This essay evaluates - 
 - Video games as a system modelling medium
 - How they provide space for a new form of historical agency , that thrives on spatial navigation and intense interaction. 
 - Counter factual in the game provide for alternative narrative structure
@@ -20,3 +21,11 @@ By engaging with the cognitive demands of the video games, Na Li argues that the
 Agency, counter factual , emergence
 
 Drawing from Li , I would like to argue that video games as agentic element for learning and historical imagination enters the lives of individuals, often prior to the introduction of the formal class. Thus, it has a greater agency in influencing the imagination of players who often enter the game space as children. Thus, it is important the historical scholarship recognise the importance of  games in  public history. (212) Thus, instead of denying the agentic role of video games in introducing historical imagination in players, we must try to improve the content itself. The way to do is by incorporating more scholarly insights into the game design. 
+
+Historical Agency
+
+According to Na Li, “Historical agency refers to the freedom to choose, act, and  observe  the  consequences  of  one’s  action,  along with  the  satisfying  power  to  take  meaningful  actions and witness the results of our decisions in interpreting the past.” (214)  (What part of this is historical?)
+
+“Video games, within the immersive and interactive  digital  infrastructure,  acquire  a  new  form  of agency” (214)
+
+Spatial navigation as a means of giving historical agency to the players? 
