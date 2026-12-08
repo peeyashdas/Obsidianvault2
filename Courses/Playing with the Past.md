@@ -2,11 +2,6 @@
 
 History and Historical Reception in Digital Gaming
 
-Assassins Creed - thin history
-Kingdom Come - too long
-Age of Empires 2 - 
-
-
 Counter factual 
 
 Workshop to pick up different analytical tool to analyse the game 
@@ -97,7 +92,8 @@ Defining culture and difference
 How can we define and discuss ‘culture’ and cultural difference in premodern societies? What forms of evidence do we have for them? 
 
 
-Summarise essay
+#### Summary Essay
+
 - You are a historical consultant helping develop an update to your case study game to expand its engagement with current scholarship . Write a proposal for an additional quest and its associated mechanics , and argue for why it should be included. 
 
 Quest - add a function , or a narrative component (diplomatic encounter in CK2) , can involve adding component 
@@ -120,3 +116,5 @@ How to
 
 10th December, 11:00 am
 In any case - contact Marlene Holm
+
+[[Literature Review - Historical Games]]
