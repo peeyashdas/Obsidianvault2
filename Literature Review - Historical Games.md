@@ -43,3 +43,11 @@ Historical Video Games as Complex Public History
 -  “They  do  not  tell  players  how  to  do  or  feel  history,  how  to  think  counterfactually,  and  how  to engage  with  trans media  storytelling—but  they  create opportunities  for  players  to  accomplish  all  of  these things.”  (220)
 - Li asks, “How in the gamification of the past influences how the public understands history?” (220)
 - He turns to the idea of *complexity* to respond to this query. The term which is derived from Latin *complexus* meaning that which consists of interconnected or interwoven parts as in structure. 
+
+#### Gaming History - Dawn Spring
+
+- Explores how video games can be could be developed to present authentic historical scholarship. 
+- Dawn Spring discusses how the works of historians an be produced in the form of video games , instead of standard monograph format. 
+- Methodology: ignoring the budget and hiring a game design team , the article imagines how historical research could be presented as a scholarly game
+- The article analyses Assassin’s Creed series, Total War series, L.A Noire, Red Dead Redemption, Crusader Kings II, Europa Universalis, Walden 
+
