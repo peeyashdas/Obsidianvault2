@@ -62,5 +62,5 @@ Historical Video Games as Complex Public History
 Spring has noted that the popular history games that he discusses in the article all offer examples into creating scholarly video game. Each offer an aspect of potential genres, means of constructing historical narratives and ideas for developing fully historically based mechanics. Can I borrow any of these mechanics to add to my proposal?
 
 
-
+Spring writes that a stark difference between the monograph publication of a historian and the scholarly video game, lies in the targeted audience. Often, writing for other historians, writes Spring, the historical works tend to sideline the engaging or entertainment aspect of the text. However, the playability of a video game deeply relies on the its ability to engage the player, and thus, it is important that in its complexity it must not sacrifice the playability of a game.
 
