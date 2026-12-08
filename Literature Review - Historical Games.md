@@ -33,3 +33,11 @@ Historical Agency
 Character building in Three Kingdoms
 - Major systems designed into the game include char- acter,  guanxi,  wuxing,  among  others.  The  character system  has  been  revamped  to  include  unique  entities, diverse  backgrounds,  and  multiple  traits.  All  charac- ters  are  capable  of  performing  multiple  roles,  such  as generals, diplomats, or spies. The game features a cast of hundreds of historical figures, some of whom are fa- mous personalities, each with a distinct design. (215)
 - Remarkably,  through  multiple  mechanics—ranging from  diplomacy  and  court  politics  to  reforms  and heroes—the Three Kingdom games demonstrate agent- based  emergence (215)
+
+Counter factual thinking and imagination
+
+**Counterfactual thinking** is a concept in psychology that involves the human tendency to create possible alternatives to life events that have already occurred; something that is contrary to what actually happened.
+
+Historical Video Games as Complex Public History
+
+- If history is a
