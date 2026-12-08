@@ -31,8 +31,8 @@ Historical Agency
 
 
 Character building in Three Kingdoms
-- Major systems designed into the game include char- acter,  guanxi,  wuxing,  among  others.  The  character system  has  been  revamped  to  include  unique  entities, diverse  backgrounds,  and  multiple  traits.  All  charac- ters  are  capable  of  performing  multiple  roles,  such  as generals, diplomats, or spies. The game features a cast of hundreds of historical figures, some of whom are fa- mous personalities, each with a distinct design. (215)
-- Remarkably,  through  multiple  mechanics—ranging from  diplomacy  and  court  politics  to  reforms  and heroes—the Three Kingdom games demonstrate agent- based  emergence (215)
+- “Major systems designed into the game include char- acter,  guanxi,  wuxing,  among  others.  The  character system  has  been  revamped  to  include  unique  entities, diverse  backgrounds,  and  multiple  traits.  All  charac- ters  are  capable  of  performing  multiple  roles,  such  as generals, diplomats, or spies. The game features a cast of hundreds of historical figures, some of whom are fa- mous personalities, each with a distinct design. (215)
+- Remarkably,  through  multiple  mechanics—ranging from  diplomacy  and  court  politics  to  reforms  and heroes—the Three Kingdom games demonstrate agent- based  emergence.” (215)
 
 Counter factual thinking and imagination
 
@@ -40,4 +40,6 @@ Counter factual thinking and imagination
 
 Historical Video Games as Complex Public History
 
-- If history is a
+-  “They  do  not  tell  players  how  to  do  or  feel  history,  how  to  think  counterfactually,  and  how  to engage  with  trans media  storytelling—but  they  create opportunities  for  players  to  accomplish  all  of  these things.”  (220)
+- Li asks, “How in the gamification of the past influences how the public understands history?” (220)
+- He turns to the idea of *complexity* to respond to this query. The term which is derived from Latin *complexus* meaning that which consists of interconnected or interwoven parts as in structure. 
