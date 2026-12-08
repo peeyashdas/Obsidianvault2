@@ -24,8 +24,8 @@ Drawing from Li , I would like to argue that video games as agentic element for 
 
 Historical Agency
 
-According to Na Li, “Historical agency refers to the freedom to choose, act, and  observe  the  consequences  of  one’s  action,  along with  the  satisfying  power  to  take  meaningful  actions and witness the results of our decisions in interpreting the past.” (214)  (What part of this is historical?)
-
-“Video games, within the immersive and interactive  digital  infrastructure,  acquire  a  new  form  of agency” (214)
-
-Spatial navigation as a means of giving historical agency to the players? 
+- According to Na Li, “Historical agency refers to the freedom to choose, act, and  observe  the  consequences  of  one’s  action,  along with  the  satisfying  power  to  take  meaningful  actions and witness the results of our decisions in interpreting the past.” (214)  (What part of this is historical?)
+- “Video games, within the immersive and interactive  digital  infrastructure,  acquire  a  new  form  of agency” (214)
+- Spatial navigation as a means of giving historical agency to the players? 
+- Na Li , uses the term prosumers , a combination of producer and consumer. (214)
+- 
