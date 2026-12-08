@@ -16,3 +16,4 @@ According to Na Li , historical games feature -
 - Forstering serious counter factual thinking and imagination (211)
 
 By engaging with the cognitive demands of the video games, Na Li argues that the video games have transformed players as historical agents. This is a crucial turning point in historical imagination in Asia, where states have played the key role in curating a collective memory. (211) 
+
