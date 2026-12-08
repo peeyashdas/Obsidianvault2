@@ -28,4 +28,8 @@ Historical Agency
 - “Video games, within the immersive and interactive  digital  infrastructure,  acquire  a  new  form  of agency” (214)
 - Spatial navigation as a means of giving historical agency to the players? 
 - Na Li , uses the term prosumers , a combination of producer and consumer. (214)
-- 
+
+
+Character building in Three Kingdoms
+- Major systems designed into the game include char- acter,  guanxi,  wuxing,  among  others.  The  character system  has  been  revamped  to  include  unique  entities, diverse  backgrounds,  and  multiple  traits.  All  charac- ters  are  capable  of  performing  multiple  roles,  such  as generals, diplomats, or spies. The game features a cast of hundreds of historical figures, some of whom are fa- mous personalities, each with a distinct design. (215)
+- Remarkably,  through  multiple  mechanics—ranging from  diplomacy  and  court  politics  to  reforms  and heroes—the Three Kingdom games demonstrate agent- based  emergence (215)
