@@ -78,4 +78,5 @@ Introduction
 
 Expectations vs. Reality : Perceived accuracy when women are in historical video games - Clair Manning
 
-1. Manning argues tha
+1. Manning argues that historical accuracy is used by gamers under the belief that untold recently women were confined to domestic spaces and therefore should not figure as action heroes in the video games. (57)
+
