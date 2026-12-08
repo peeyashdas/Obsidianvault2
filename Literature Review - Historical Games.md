@@ -13,9 +13,10 @@ According to Na Li , historical games feature -
 
 “Who can be considered the agents of history; the humans, the computers or the interface the mediates between them? Well designed historical video games provide a compelling case to address these questions.” How?
 - They create stimulative , immersive and interactive space that opens up new possibilities for engaging with history 
-- Forstering serious counter factual thinking and imagination (211)
+- Fostering serious counter factual thinking and imagination (211)
 
 By engaging with the cognitive demands of the video games, Na Li argues that the video games have transformed players as historical agents. This is a crucial turning point in historical imagination in Asia, where states have played the key role in curating a collective memory. (211)
 
+Agency, counter factual , emergence
 
-
+Drawing from Li , I would like to argue that video games as agentic element for learning and historical imagination enters the lives of individuals, often prior to the introduction of the formal class. Thus, it has a greater agency in influencing the imagination of players who often enter the game space as children. Thus, it is important the historical scholarship recognise the importance of  games in  public history. (212) Thus, instead of denying the agentic role of video games in introducing historical imagination in players, we must try to improve the content itself. The way to do is by incorporating more historically authentic imagination of 
