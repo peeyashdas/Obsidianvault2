@@ -71,5 +71,11 @@ One way in which this has been achieved by two games are Pentiment and Tiny Book
 1. Majewski points that Sid Meiers’ Civilisation allows the player great historical agency to shape their entire civilisation as well as world history. Historical agency is a desirable element to provide to the player, however, in order to maintain the historical authenticity it is important to probe into the question of agency itself. To ask who have been the historical agents and how? Surely the answer will no be the same if we were to look at it through lens of race, gender, class, nationalities , and intersectionalities there of. For my quest proposal of Guild II, I therefore wish to argue for a differential degree of historical agency based on that biological sex of the playing agent.
 #### Women in Historical and Archaeological Video Games - Jane Drycott
 
+Introduction
+
 1. Historical accuracy and historical authenticity, may appear to be interchangeable, however, in context of video game design, Jane Drycott argues that “authenticity ” is a a subjective values as what players perceive to be authentic have the potential to vary considerably. (Christian Rollinger in Drycott, 3)
 2. Ms Male Character - where a female character is simply a variant of an established male character albeit with stereotypical female identifiers (14) Lara Phenomenon (15)
+
+Expectations vs. Reality : Perceived accuracy when women are in historical video games - Clair Manning
+
+1. Manning argues tha
