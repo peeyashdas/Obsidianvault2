@@ -67,4 +67,3 @@ Spring writes that a stark difference between the monograph publication of a his
 One way in which this has been achieved by two games are Pentiment and Tiny Bookshop. While Pentiment, a historical video game engages the temporal authenticity of the characters in the artistic style that has been employed to create them, thus incorporating a cultural knowledge as a visual effect, Tiny Bookshop, far from the genre of historical games, incorporates knowledge of books, by shelving the bookshelf with real titles, giving the players an opportunity to engage in books that exist in real life. A similar attempt make be undertaken by historical video games that deal with manuscript, and historical sources. 
 
 
-#### 
