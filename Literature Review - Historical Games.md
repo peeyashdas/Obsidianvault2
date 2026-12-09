@@ -84,4 +84,4 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 
 1. Fourth wave feminism 
 	- Women’s use of social median as a means of activism, eg. girl gaze project, free the nipple campaign
-2. In 2013, Lara was given a “feminist” twist , by writer Rhianna Prachett , providing her a physical, narratological and ludological make over. 
+2. In 2013, Lara was given a “feminist” twist , by writer Rhianna Prachett , providing her a physical, narratological and ludological make over. This was achieved through at two major changes , that is , desexualisation of the character and increase in the playable female protagonists. By desexualisation of characters, Manning, refers to the works of Teresa Lynch , Jessica Tompkins, Irene Van Driel and Niki Fritz to refer to the toning down of the hypersexual features of the female characters like disproportionately large breast , exaggerated waist to hip ratio. 
