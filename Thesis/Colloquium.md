@@ -129,7 +129,7 @@ WR Acroid - researcher on diet and consumption
 
 #### Tanja Buhrer - 02.12.26 - DONE
 
-#### Leo Sedlmair - 09.12.26
+#### Leo Sedlmair - 09.12.26 - DONE
 
 Otto Koenigsberger (1908 -  1999) - Gov architect for Mysore state, Director of Housing GoI, 
 
