@@ -98,7 +98,7 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 6. The ability to select the protagonist's gender is a feature of more recent video games. This is evident, for instance, with Eivor Varinsdottir in AC Valhalla and the character Dani Rojas in FARCRY 6. Choosing the female or male version of the character does not, in either scenario, entail altering the character's name, the plot, or the events that take place throughout the video game narrative. Furthermore, regardless of the selected gender, Eivor's character even dons the same armor and attire. Even though there may be a female protagonist in these video games, the attitudes, values, and behaviors are interpreted as a reaction to roles that are typically associated with men. As a result, it is evident that the female figure has become more masculine. With the exception of the sexual characteristics, the female character remains identical to the male profile. (545)
 7. The authors emphasise that being a woman should not be an alternative to the default gender, even though there have been some advancements in the inclusion of women as video game protagonists. There is a need for  unconventional female characters who tell their own stories and exhibit various motivations, interests, and ways of interacting with their surroundings. (545)
 
-#### Historical Video Games inn the Context of Public History - Belyaev & Belyaev
+#### Historical Video Games in the Context of Public History - Belyaev & Belyaev
 
 1. G Frasca argues that video games should primarily be understood as simulations rather than simple representations of reality. By simulation, he means recreating selected characteristics and behaviours of an original system through a different system. For instance, a historical video game may model aspects of medieval society, such as feudal relationships, warfare and gender hierarchies, through its rules and mechanics. However, a simulation can never be identical to the original system because it can only reproduce certain characteristics while simplifying or excluding others. Thus, a video game offers a selective model of the past rather than an exact recreation of historical reality.
 2. Historical video games as public history: Video games have moved beyond entertainment and become an important medium for shaping popular historical consciousness and collective memory. (pp. 51–54)
@@ -115,6 +115,10 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 13. **Reproduction of historical stereotypes: Commercial video games often reproduce existing political myths, cultural assumptions and established historical interpretations to appeal to their audiences. (pp. 65–66)**
 14. Western-centric interpretations of history: Many historical video games promote Western and American-centric understandings of historical development, sometimes presenting Western political and cultural models as superior. (pp. 65–66)
 15. Video games as instruments of memory politics: Historical video games influence collective memory and public understandings of the past, making them important instruments in the construction and transmission of historical interpretations. (pp. 51–54, 65–66)
+
+#### Introduction : what is historical game studies? 
+
+
 
 
 
