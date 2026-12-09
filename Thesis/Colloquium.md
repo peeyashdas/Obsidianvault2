@@ -137,7 +137,7 @@ Project title- Building Modernity: Otto Koenigsbergers Work in the Tension betwe
 
 What does the trajectory of Otto tell us about the emergence of a global conception of town planning and the provision of housing as developmental and its for concrete forms in India, thereby considering his marginal cosmopolitan position as a German Jew? - Does this by any degree hint to communal ghettoisation that occurred in India in the post partition period? 
 
-Nehruvian India was also a post partition India, and presented its own challenges with urban planning in the light of the large scale migration and displacement? Does your research acknowledge this aspect of urban planning in India, where city is not only a project? 
+Nehruvian India was also a post partition India, and presented its own challenges with urban planning in the light of the large scale migration and displacement? Does your research acknowledge this aspect of urban planning in India, that post partition, cities like Delhi become more than its architecture and planning, how people began to occupy every empty space , making it into refugee camps , their homes? 
 
 You did mention that the housing, as a part of the wider institutional experimentation post Independence. From the discussions, on planning of Amritsar (Sayeed Ahmed), are there any similarities that you find in the cities you are dealing with, especially over what the city would signify? What would be the nature of the city, a secular space or a religious centre ? Did these issues plague Otto’s planning projects? 
 
