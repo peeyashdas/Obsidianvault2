@@ -90,5 +90,7 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 
 #### Women in Video Games - Torre Sierra , Guichot - Reina
 
-1. Study assesses gender representation in mainstream games in Spain
-2. Women constitute 17.78% of games covers and 32.29% of in - game audiovi
+1. Study assesses gender representation in mainstream games in Spain, higlighting the impact of these patterns on children and young players’ identity formation
+2. Women constitute 17.78% of games covers and 32.29% of in - game audiovisual content.
+3. Tendency to masculinise female figures
+4. According to authors, video games are socio - cultural product and have the ability to shape our perception of the world.
