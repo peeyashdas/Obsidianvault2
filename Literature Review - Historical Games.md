@@ -100,4 +100,21 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 
 #### Historical Video Games inn the Context of Public History - Belyaev & Belyaev
 
-1. G Frasca 
+1. G Frasca argues that video games should primarily be understood as simulations rather than simple representations of reality. By simulation, he means recreating selected characteristics and behaviours of an original system through a different system. For instance, a historical video game may model aspects of medieval society, such as feudal relationships, warfare and gender hierarchies, through its rules and mechanics. However, a simulation can never be identical to the original system because it can only reproduce certain characteristics while simplifying or excluding others. Thus, a video game offers a selective model of the past rather than an exact recreation of historical reality.
+2. Historical video games as public history: Video games have moved beyond entertainment and become an important medium for shaping popular historical consciousness and collective memory. (pp. 51–54)
+3. Video games as historical simulations: Games do not reproduce historical reality in its entirety. They selectively reconstruct certain characteristics and behaviours of historical societies through their mechanics and rules. (p. 57)
+4. **Classification of historical reconstructions: Historical video games can be classified into three categories: factual (plot-oriented and setting-oriented), logical-dynamic and hybrid reconstructions. (pp. 57–60)**
+5. **Selective representation of history: Video games necessarily include certain historical elements while excluding others. These selections influence how players understand and interpret the past. (p. 58)**
+6. Limitations of historical reconstruction: The technical and structural architecture of video games limits their ability to reproduce historical events accurately. (pp. 54–57)
+7. Interactive nature of historical narratives: Players can influence the development and outcomes of historical narratives through their decisions, creating alternative possibilities and sometimes departing from actual historical events. (pp. 54–56)
+8. Deconstruction of historical narratives: Features such as non-linearity, alternative outcomes and the ability to reload games challenge the idea of history as fixed and irreversible. (pp. 55–56)
+9. Fragmentation of historical memory: By allowing players to experience alternative historical outcomes, video games can fragment established historical narratives and produce different versions of the past. (p. 56)
+10. Politicisation of historical narratives: Historical video games can communicate ideological and political interpretations through their storylines and representations of historical events. (pp. 61–63)
+11. **Historical omissions and silences: The exclusion of particular historical events, personalities or groups can be as significant as their representation, producing selective understandings of history. (pp. 63–64)**
+12. Procedural rhetoric and ideological influence: Game mechanics and internal rules can communicate ideological assumptions by encouraging players to adopt particular behaviours, strategies and systems of values. (p. 64)
+13. **Reproduction of historical stereotypes: Commercial video games often reproduce existing political myths, cultural assumptions and established historical interpretations to appeal to their audiences. (pp. 65–66)**
+14. Western-centric interpretations of history: Many historical video games promote Western and American-centric understandings of historical development, sometimes presenting Western political and cultural models as superior. (pp. 65–66)
+15. Video games as instruments of memory politics: Historical video games influence collective memory and public understandings of the past, making them important instruments in the construction and transmission of historical interpretations. (pp. 51–54, 65–66)
+
+
+
