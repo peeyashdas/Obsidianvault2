@@ -127,10 +127,17 @@ WR Acroid - researcher on diet and consumption
 
 
 
-#### Tanja Buhrer - 02.12.26
+#### Tanja Buhrer - 02.12.26 - DONE
 
 #### Leo Sedlmair - 09.12.26
 
+Otto Koenigsberger (1908 -  1999) - Gov architect for Mysore state, Director of Housing GoI, 
+
+Project title- Building Modernity: Otto Koenigsbergers Work in the Tension between Nehruvian and Global Models of Development 
+
+What does the trajectory of Otto tell use about the emergence f a global conception of town planning and the provision of housing as developmental and its for concrete forms in India, thereby considering his marginal cosmopolitan position as a German Jew? - Does this by any degree hint to communal ghettoisation that occurred in India in the post partition period? 
+
+Ne
 #### Sadia Bajwa - 16.12.26
 
 #### Lincy Parvethenu - 13.01.27
