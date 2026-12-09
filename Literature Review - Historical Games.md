@@ -87,3 +87,8 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 2. In 2013, Lara was given a “feminist” twist , by writer Rhianna Prachett , providing her a physical, narratological and ludological make over. This was achieved through at two major changes , that is , desexualisation of the character and increase in the playable female protagonists. By desexualisation of characters, Manning, refers to the works of Teresa Lynch , Jessica Tompkins, Irene Van Driel and Niki Fritz to refer to the toning down of the hypersexual features of the female characters like disproportionately large breast , exaggerated waist to hip ratio. (327)
 3. For Esther MacCallum - Stewart , new Lara is “fit and muscular without overstepping current ideals of athletic womanhood.” (328) Moreover, new Lara is portrayed as a “complex , emotive character , rather than a gun - toting action heroine”. (328)
 4. According to Manning, “New Lara’s display of femininity is not so much embedded in the trilogy’s narrative, but rather in its ludological elements , which emphasis (feminine) vulnerability.“ (331) 
+
+#### Women in Video Games - Torre Sierra , Guichot - Reina
+
+1. Study assesses gender representation in mainstream games in Spain
+2. Women constitute 17.78% of games covers and 32.29% of in - game audiovi
