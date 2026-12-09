@@ -135,9 +135,13 @@ Otto Koenigsberger (1908 -  1999) - Gov architect for Mysore state, Director of 
 
 Project title- Building Modernity: Otto Koenigsbergers Work in the Tension between Nehruvian and Global Models of Development 
 
-What does the trajectory of Otto tell use about the emergence f a global conception of town planning and the provision of housing as developmental and its for concrete forms in India, thereby considering his marginal cosmopolitan position as a German Jew? - Does this by any degree hint to communal ghettoisation that occurred in India in the post partition period? 
+What does the trajectory of Otto tell us about the emergence of a global conception of town planning and the provision of housing as developmental and its for concrete forms in India, thereby considering his marginal cosmopolitan position as a German Jew? - Does this by any degree hint to communal ghettoisation that occurred in India in the post partition period? 
 
-Ne
+Nehruvian India was also a post partition India, and presented its own challenges with urban planning in the light of the large scale migration? Do discuss this in your chapter on Delhi? How do your research acknowledge this aspect of urban planning in India? 
+
+2.3 Migration: Possibilities an the interplay of structural and personal
+4 Delhi: Director of Housing
+
 #### Sadia Bajwa - 16.12.26
 
 #### Lincy Parvethenu - 13.01.27
