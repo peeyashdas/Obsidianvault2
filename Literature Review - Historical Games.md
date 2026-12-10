@@ -55,7 +55,7 @@ Historical Video Games as Complex Public History
 
 “ Video games represent ‘the behaviour of systems’ (Fullerton and Swain 2008a, 57, 2008b, 2008c) and ‘make arguments about how social or cultural systems work in the world – or how they could work’ (Bogost 2008, 136).“ (208)
 
-“The edited volume Playing with the Past: Digital Games and the Simulationof History represents the most comprehensive analysis to date of ‘historicalrepresentation,’ ‘historical simulation,’ as well as ‘how games advance history’(Kapell and Elliott 2013). Kapell and Elliott argue that ‘historical video gamesallow for an in-depth understanding not just of facts, dates, people, or events, butalso of the complex discourse of contingency, conditions, and circumstances,which underpin a genuine understanding of history’ (402– 409)”  (209)
+“The edited volume Playing with the Past: Digital Games and the Simulationof History represents the most comprehensive analysis to date of ‘historicalr epresentation,’ ‘historical simulation,’ as well as ‘how games advance history’(Kapell and Elliott 2013). Kapell and Elliott argue that ‘historical video gamesallow for an in-depth understanding not just of facts, dates, people, or events, butalso of the complex discourse of contingency, conditions, and circumstances,which underpin a genuine understanding of history’ (402– 409)”  (209)
 
 **The reading provides for a understanding of video games where the players are able to generate their own historical content , user - effected historical narrative and historical authenticity and realism.**   - This is the major argument of all scholarship on historical video games. 
 
