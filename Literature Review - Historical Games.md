@@ -116,7 +116,6 @@ Fourth wave feminism in video games: An Analysis of Lara Croft
 14. Western-centric interpretations of history: Many historical video games promote Western and American-centric understandings of historical development, sometimes presenting Western political and cultural models as superior. (pp. 65–66)
 15. Video games as instruments of memory politics: Historical video games influence collective memory and public understandings of the past, making them important instruments in the construction and transmission of historical interpretations. (pp. 51–54, 65–66)
 
-#### 
 
 
 
