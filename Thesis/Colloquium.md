@@ -145,6 +145,11 @@ You did mention that the housing, as a part of the wider institutional experimen
 
 Campus Politics and Cold War Horizons
 Student activism and ideological contestant ion in 1950s Pakistan
+- Two student association - DZF and IGT
+- Story of interaction begins in 1950 Karachi, revolves around the history of the student movement in 1953, led by DSF , and largest movement in West Pakistan, on the basis of citizenship rights of the students
+- Anti imperialist sentiments led to student movement and a global Muslim solidarity (idea of ummah)
+- Higher education student were objects of state led education programme and expected to take leadership roles in the post colonial Pakistan , possessed the language of citizenship, 
+- Students we
 #### Lincy Parvethenu - 13.01.27
 
 #### Joanna Simonow - 20.01.27
