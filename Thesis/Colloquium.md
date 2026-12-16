@@ -124,9 +124,6 @@ Cochin Restaurant - sell cheap meal using only non - rice grains - teaching rest
 Feeding  the Working Body - Canteens , estates and the calorie
 
 WR Acroid - researcher on diet and consumption
-
-
-
 #### Tanja Buhrer - 02.12.26 - DONE
 
 #### Leo Sedlmair - 09.12.26 - DONE
@@ -146,6 +143,8 @@ You did mention that the housing, as a part of the wider institutional experimen
 
 #### Sadia Bajwa - 16.12.26
 
+Campus Politics and Cold War Horizons
+Student activism and ideological contestant ion in 1950s Pakistan
 #### Lincy Parvethenu - 13.01.27
 
 #### Joanna Simonow - 20.01.27
