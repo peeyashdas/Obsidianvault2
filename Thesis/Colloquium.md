@@ -157,6 +157,9 @@ Student activism and ideological contestation in 1950s Pakistan
 	- However, the two groups collaborated in the January movement, however, they had their own altercation among them, especially in the form of student journals - Students Voice and Students Herald
 - Transnationation Horizon
 
+Humaira Iqtidar
+
+
 Could you elaborate on the ideologies of these two groups? 
 
 What was the attitude of the state towards these two groups? Did any of these two groups have a favourable stance with the state? Or both were looked at with suspicion?  
