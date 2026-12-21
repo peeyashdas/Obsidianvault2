@@ -30,6 +30,8 @@ Global Environmental History : Term Paper
 	- NOT summarising
 	- Come - in for feedback
 
+1. Followed a logical structure, with introduction, body and conclusion, and relevant subheadings and citations. 
+2. 
 #### Expose
 
 Due - 16th October
