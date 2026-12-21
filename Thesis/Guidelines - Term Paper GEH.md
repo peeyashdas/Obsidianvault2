@@ -30,9 +30,12 @@ Global Environmental History : Term Paper
 	- NOT summarising
 	- Come - in for feedback
 
-1. Followed a logical structure, with introduction, body and conclusion, and relevant subheadings and citations. 
-2. 
-#### Expose
+1. Followed a logical structure, with introduction, body and conclusion, and relevant subheadings and valid citations and bibliography.
+2. Established a historical debate around sanitation and hygiene in imperial colonies and tried to bring in relevant examples where necessary.
+3. It brought in an analysis of a primary source and case studies where necessary. 
+4. Explored original ideas, linking environmental history, urban history and sensory history. 
+5. The paper also displayed my independent opinion , relevant to the seminar. 
+6. The topic was previously discussed with the professors through an expose submission, where it was approved for development into a full term paper.
 
 Due - 16th October
 
